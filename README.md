@@ -4,7 +4,7 @@
 
 Uma ferramenta CLI em Python para compressão eficiente de imagens, capaz de reduzir substancialmente o tamanho de arquivos de imagem mantendo uma qualidade visual aceitável.
 
-⚠️ **Nota:** O CLICompressor foi desenvolvido com o propósito de suprir uma demanda operacional da empresa na qual atuo, permitindo a compressão de imagens de forma adequada, personalizável e sem as eventuais limitações de serviços online. Parte integrante do ecossistema de ferramentas internas para ganho de produtividade.
+⚠️ **Nota:** O CLICompressor foi desenvolvido com o propósito de suprir uma demanda operacional de uma empresa na qual atuei, permitindo a compressão de imagens de forma adequada, personalizável e sem as eventuais limitações de serviços online. Parte integrante do ecossistema de ferramentas internas para ganho de produtividade.
 
 ## Características
 
